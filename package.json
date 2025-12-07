@@ -1,0 +1,25 @@
+{
+  "name": "test-giti",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/VinsTexx/test#readme",
+  "bugs": {
+    "url": "https://github.com/VinsTexx/test/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VinsTexx/test.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@types/mysql": "^2.15.27",
+    "dayjs": "^1.11.19",
+    "momentjs": "^2.0.0"
+  }
+}
